@@ -1,0 +1,9 @@
+*.tar.gz
+*.zip
+*.log
+*.key
+*.pem
+*.kubeconfig
+.private/
+.env*
+.DS_Store
