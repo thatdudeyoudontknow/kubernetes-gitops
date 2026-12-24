@@ -1,0 +1,5 @@
+Web stack installed in {{ .Release.Namespace }}.
+NGINX NodePort: {{ .Values.nginx.nodePort }}
+Prove both backends from inside your cluster:
+  curl http://<node-ip>:{{ .Values.nginx.nodePort }}/a/
+  curl http://<node-ip>:{{ .Values.nginx.nodePort }}/b/
